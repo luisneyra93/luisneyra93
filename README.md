@@ -30,38 +30,21 @@ Desarrollador **backend** enfocado en construir APIs robustas y seguras con **Ne
 
 <div align="center">
 
-**⚙️ Backend**
-
-<img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-<img src="https://img.shields.io/badge/NestJS-0d1117?style=for-the-badge&logo=nestjs&logoColor=E0234E" />
-<img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
-<img src="https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=white" />
-
-**🎨 Frontend**
-
-<img src="https://img.shields.io/badge/Angular-0d1117?style=for-the-badge&logo=angular&logoColor=DD0031" />
-<img src="https://img.shields.io/badge/RxJS-0d1117?style=for-the-badge&logo=reactivex&logoColor=B7178C" />
-
-**🗄️ Datos**
-
-<img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1" />
-<img src="https://img.shields.io/badge/TypeORM-0d1117?style=for-the-badge&logo=typeorm&logoColor=FE0803" />
-
-**🔐 Seguridad & Calidad**
-
-<img src="https://img.shields.io/badge/JWT-0d1117?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-<img src="https://img.shields.io/badge/Jest-0d1117?style=for-the-badge&logo=jest&logoColor=C21325" />
-<img src="https://img.shields.io/badge/Swagger-0d1117?style=for-the-badge&logo=swagger&logoColor=85EA2D" />
-<img src="https://img.shields.io/badge/ESLint-0d1117?style=for-the-badge&logo=eslint&logoColor=4B32C3" />
-
-**🔌 Integraciones & Tools**
-
-<img src="https://img.shields.io/badge/Mercado_Pago-0d1117?style=for-the-badge&logo=mercadopago&logoColor=00B1EA" />
-<img src="https://img.shields.io/badge/WhatsApp-0d1117?style=for-the-badge&logo=whatsapp&logoColor=25D366" />
-<img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" />
-<img src="https://img.shields.io/badge/Postman-0d1117?style=for-the-badge&logo=postman&logoColor=FF6C37" />
+<img src="https://skillicons.dev/icons?i=ts,nestjs,nodejs,express&theme=dark" />
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=angular,mysql,jest,postman&theme=dark" />
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
 
 </div>
+
+| ⚙️ Backend | 🎨 Frontend | 🗄️ Datos |
+|:--:|:--:|:--:|
+| `NestJS` `Node.js` `Express` | `Angular` `RxJS` | `MySQL` `TypeORM` |
+
+| 🔐 Seguridad | 🧪 Calidad | 🔌 Integraciones |
+|:--:|:--:|:--:|
+| `JWT` `Passport` `bcrypt` `Helmet` | `Jest` `Swagger` `ESLint` | `Mercado Pago` `WhatsApp` `Webhooks` |
 
 ---
 
