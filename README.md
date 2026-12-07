@@ -17,22 +17,17 @@
 
 ### `$ whoami`
 
-```typescript
-const luis: Developer = {
-  role:       "Backend Developer",
-  stack:      ["TypeScript", "NestJS", "Node.js", "Angular"],
-  database:   ["MySQL", "TypeORM"],
-  security:   ["JWT", "Passport", "bcrypt", "Helmet", "Rate Limiting"],
-  testing:    ["Jest", "Supertest"],
-  integrations: ["Mercado Pago (SPEI)", "WhatsApp", "Webhooks"],
-  currently:  "Construyendo bots de WhatsApp + panel de administración",
-  openToWork: true,
-};
-```
+Desarrollador **backend** enfocado en construir APIs robustas y seguras con **NestJS** y **TypeScript**.
+
+- 🔭 Construyendo **bots de WhatsApp** y su panel de administración en **Angular**
+- 💳 Integración de pagos **SPEI** con **Mercado Pago** (órdenes, webhooks y dashboard)
+- 🔐 Seguridad en APIs: **JWT**, **Passport**, **bcrypt**, **Helmet** y *rate limiting*
+- 🗄️ Modelado de datos con **MySQL + TypeORM** y migraciones
+- 🧪 Pruebas con **Jest** y documentación con **Swagger**
 
 ---
 
-### `$ cat stack.json`
+### `$ ls ~/stack`
 
 <div align="center">
 
