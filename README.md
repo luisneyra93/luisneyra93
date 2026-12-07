@@ -3,13 +3,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3460,100:00d9ff&height=180&section=header&text=Luis%20Neyra&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Backend%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/luisneyra93">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=420&lines=%3E+Backend+Developer;%3E+NestJS+%C2%B7+TypeScript+%C2%B7+Angular;%3E+APIs+REST+%2B+Pagos+SPEI;%3E+Bots+de+WhatsApp+%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=420&lines=%3E+Backend+Developer;%3E+NestJS+%C2%B7+TypeScript+%C2%B7+Angular;%3E+APIs+REST+%2B+Pagos+SPEI;%3E+Bots+de+WhatsApp" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/status-open__to__work-00d9ff?style=flat-square&labelColor=0d1117" />
-<img src="https://komarev.com/ghpvc/?username=luisneyra93&style=flat-square&color=00d9ff&label=profile+views" />
 
 </div>
 
@@ -89,17 +88,11 @@ Desarrollador **backend** enfocado en construir APIs robustas y seguras con **Ne
 
 ---
 
-### `$ git log --stats`
+### `$ git log --streak`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=luisneyra93&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&count_private=true" width="100%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisneyra93&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff" width="100%" />
-
 <img src="https://streak-stats.demolab.com?user=luisneyra93&theme=tokyonight&hide_border=true&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" width="100%" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=luisneyra93&bg_color=0d1117&color=00d9ff&line=0f3460&point=ffffff&area=true&hide_border=true" width="100%" />
 
 </div>
 
