@@ -34,7 +34,7 @@ Desarrollador **backend** enfocado en construir APIs robustas y seguras con **Ne
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=angular,mysql,jest,postman&theme=dark" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github&theme=dark" />
 
 </div>
 
